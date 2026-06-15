@@ -1,0 +1,80 @@
+baseURL: https://freefonts.pages.dev/
+locale: zh-cn
+title: 免费商用字体导航
+theme: PaperMod
+
+# 首页显示设置
+params:
+  author: 字体导航
+  defaultTheme: auto
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: false
+  ShowToc: true
+  ShowFullTextinRSS: true
+  disableSpecial1stPost: true
+
+  # 搜索 (后续用 Pagefind 替换)
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys:
+      - title
+      - description
+      - content
+      - tags
+
+  # 首页描述
+  description: "精选免费可商用中英文字体，每款都经过实测验证。为设计师和开发者提供可靠的字体选择。"
+  keywords:
+    - 免费商用字体
+    - 可商用字体
+    - 中文字体
+    - 英文字体
+    - 开源字体
+
+  # Open Graph
+  images:
+    - /images/og-image.png
+
+# 菜单
+menu:
+  main:
+    - name: 字体列表
+      url: /fonts/
+      weight: 10
+    - name: 关于
+      url: /about/
+      weight: 20
+
+# SEO
+sitemap:
+  changefreq: weekly
+  priority: 0.5
+
+# 分类法
+taxonomies:
+  category: categories
+  tag: tags
+  license: licenses
+
+# Markdown
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    style: github
+
+# 输出
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
